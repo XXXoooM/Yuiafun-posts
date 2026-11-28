@@ -1,8 +1,8 @@
 ---
 title: "2026-11-28 AI开源项目"
-published: 2026-11-28 10:00:59 +0800
+published: 2026-11-28 10:02:02 +0800
 description: "2026年11月28日 AI开源项目，包含实用技巧和项目推荐"
-image: "https://images.xxapi.cn/images/acg/pc/imv2Er4W8hqq6fuAS7BJ8G7w.jpg"
+image: "https://images.xxapi.cn/images/acg/pc/GQjRH2Rd3sXD82CpLNK0PcCU.jpg"
 tags:
   - 开源
   - GitHub
