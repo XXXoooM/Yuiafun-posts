@@ -1,8 +1,8 @@
 ---
 title: "2026-12-23 AI热点新闻"
-published: 2026-12-23 10:07:10 +0800
+published: 2026-12-23 17:46:28 +0800
 description: "2026年12月23日 AI热点新闻，包含实用技巧和项目推荐"
-image: "https://images.xxapi.cn/images/acg/pc/image_5_ebc48946.jpg"
+image: "https://images.xxapi.cn/images/acg/pc/knQm2hmQKztx4GamiKHovqYK.jpg"
 tags:
   - AI新闻
   - 科技动态
